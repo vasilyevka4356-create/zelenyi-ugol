@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зелёный угол - магазин комнатных растений</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=PT+Serif:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">Зелёный <span>угол</span></a>
+
+            <button class="burger" type="button" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#gallery">Фото</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <a href="tel:+79991234567" class="header-phone">+7 (999) 123-45-67</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- главный экран -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-label">Цветочная лавка на Садовой, 14</p>
+                    <h1>Растения, которые переживут даже вашу командировку</h1>
+                    <p>Подбираем цветы под ваш подоконник, освещение и характер. Если растение не прижилось за первый месяц - поменяем.</p>
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn">Смотреть каталог</a>
+                        <a href="#about" class="btn btn-outline">Как мы работаем</a>
+                    </div>
+                </div>
+
+                <div class="hero-photo">
+                    <img src="img/hero.jpg" alt="Монстера в светлом горшке у окна">
+                </div>
+
+                <div class="hero-small">
+                    <img src="img/hero-small.jpg" alt="Маленькие суккуленты в керамических горшках">
+                </div>
+
+                <div class="hero-note">
+                    <b>200+</b>
+                    <span>видов растений в наличии каждую неделю</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- каталог с фильтром -->
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Каталог</h2>
+                    <p>Цены указаны вместе с горшком. Доставка по городу - от 2000 ₽ бесплатно.</p>
+                </div>
+
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="big">Крупные</button>
+                    <button class="filter-btn" data-filter="easy">Неприхотливые</button>
+                    <button class="filter-btn" data-filter="shadow">Для тени</button>
+                    <button class="filter-btn" data-filter="cactus">Кактусы и суккуленты</button>
+                </div>
+
+                <div class="cards">
+                    <article class="card" data-cat="big">
+                        <img src="img/plant1.jpg" alt="Монстера деликатесная">
+                        <div class="card-body">
+                            <h3>Монстера деликатесная</h3>
+                            <p>Высота около 70 см. Любит рассеянный свет и редкий, но обильный полив.</p>
+                            <div class="card-bottom">
+                                <span class="price">1 890 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="big">
+                        <img src="img/plant2.jpg" alt="Фикус Бенджамина в плетёном кашпо">
+                        <div class="card-body">
+                            <h3>Фикус Бенджамина</h3>
+                            <p>Не любит переездов, поэтому сразу ставьте на постоянное место.</p>
+                            <div class="card-bottom">
+                                <span class="price">1 290 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="easy shadow">
+                        <img src="img/plant3.jpg" alt="Сансевиерия с полосатыми листьями">
+                        <div class="card-body">
+                            <h3>Сансевиерия</h3>
+                            <p>Та самая «тёщин язык». Можно забыть полить на месяц - ничего не будет.</p>
+                            <div class="card-bottom">
+                                <span class="price">790 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="easy shadow">
+                        <img src="img/plant4.jpg" alt="Замиокулькас в сером горшке">
+                        <div class="card-body">
+                            <h3>Замиокулькас</h3>
+                            <p>Долларовое дерево. Спокойно растёт в дальнем углу комнаты.</p>
+                            <div class="card-bottom">
+                                <span class="price">1 150 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="shadow">
+                        <img src="img/plant5.jpg" alt="Калатея с узорчатыми листьями">
+                        <div class="card-body">
+                            <h3>Калатея</h3>
+                            <p>Красивые узоры на листьях, вечером листья складываются вверх.</p>
+                            <div class="card-bottom">
+                                <span class="price">990 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="easy">
+                        <img src="img/plant6.jpg" alt="Цветущий спатифиллум">
+                        <div class="card-body">
+                            <h3>Спатифиллум</h3>
+                            <p>Сам показывает, когда хочет пить - листья опускаются.</p>
+                            <div class="card-bottom">
+                                <span class="price">690 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="cactus easy">
+                        <img src="img/plant7.jpg" alt="Круглый кактус эхинокактус">
+                        <div class="card-body">
+                            <h3>Эхинокактус</h3>
+                            <p>Солнечный подоконник и полив раз в две недели летом.</p>
+                            <div class="card-bottom">
+                                <span class="price">450 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card" data-cat="cactus">
+                        <img src="img/plant8.jpg" alt="Набор из трёх эхеверий">
+                        <div class="card-body">
+                            <h3>Эхеверия, набор из 3 шт.</h3>
+                            <p>Каменные розы в маленьких горшках, хорошо смотрятся на столе.</p>
+                            <div class="card-bottom">
+                                <span class="price">620 ₽</span>
+                                <a href="#contacts" class="btn btn-small">В корзину</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- о магазине -->
+        <section class="about" id="about">
+            <div class="container about-grid">
+                <img src="img/about.jpg" alt="Интерьер нашего магазина с полками растений" class="about-img">
+
+                <div class="about-text">
+                    <h2>Маленький магазин с большой оранжереей</h2>
+                    <p>Мы открылись в 2019 году с двух стеллажей в арендованном подвале. Сейчас у нас свой зал на Садовой и теплица за городом, где растения проходят карантин перед продажей.</p>
+                    <p>Не продаём «одноразовые» цветы из супермаркетов: каждое растение пересаживаем в нормальный грунт и смотрим за ним хотя бы пару недель.</p>
+
+                    <ul class="advantages">
+                        <li>
+                            <b>30 дней</b>
+                            <span>гарантия приживаемости</span>
+                        </li>
+                        <li>
+                            <b>Бесплатно</b>
+                            <span>консультации в телеграме</span>
+                        </li>
+                        <li>
+                            <b>2 часа</b>
+                            <span>доставка по центру</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- как ухаживать, доп. блок -->
+        <section class="steps">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Что делать после покупки</h2>
+                    <p>Короткая памятка, которую мы кладём в каждый заказ.</p>
+                </div>
+
+                <ol class="steps-list">
+                    <li class="step">
+                        <span class="step-num">1</span>
+                        <h3>Не пересаживайте сразу</h3>
+                        <p>Дайте растению 2-3 недели привыкнуть к новой квартире.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">2</span>
+                        <h3>Найдите место</h3>
+                        <p>Посмотрите на бирку - там указано, сколько света нужно.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">3</span>
+                        <h3>Поливайте по земле</h3>
+                        <p>Не по календарю. Верхний слой подсох на 2 см - пора.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num">4</span>
+                        <h3>Пишите нам</h3>
+                        <p>Пожелтел лист или появились мошки - пришлите фото.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- галерея -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Как наши растения живут у покупателей</h2>
+                    <p>Фото присылают сами клиенты, мы просто собираем.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="g-item g-big">
+                        <img src="img/gallery1.jpg" alt="Гостиная с большим количеством растений">
+                    </figure>
+                    <figure class="g-item">
+                        <img src="img/gallery2.jpg" alt="Фикус рядом с книжной полкой">
+                    </figure>
+                    <figure class="g-item g-tall">
+                        <img src="img/gallery3.jpg" alt="Высокая пальма в углу спальни">
+                    </figure>
+                    <figure class="g-item">
+                        <img src="img/gallery4.jpg" alt="Кактусы на подоконнике">
+                    </figure>
+                    <figure class="g-item g-wide">
+                        <img src="img/gallery5.jpg" alt="Рабочий стол с растениями в горшках">
+                    </figure>
+                    <figure class="g-item">
+                        <img src="img/gallery6.jpg" alt="Кот рядом с горшком монстеры">
+                    </figure>
+                    <figure class="g-item">
+                        <img src="img/gallery7.jpg" alt="Подвесное кашпо с традесканцией">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- отзывы -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Отзывы</h2>
+                </div>
+
+                <div class="reviews-list">
+                    <article class="review">
+                        <p>Брала калатею, через неделю начали сохнуть кончики листьев. Написала в телеграм, мне за 10 минут объяснили, что дело в сухом воздухе от батареи. Переставила - всё прошло.</p>
+                        <div class="review-author">
+                            <div class="avatar">АК</div>
+                            <div>
+                                <b>Анна К.</b>
+                                <span>октябрь 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review">
+                        <p>Заказывал монстеру в офис. Привезли в тот же день, аккуратно, ни одного сломанного листа. Цена чуть выше, чем на маркетплейсе, но растение явно здоровее.</p>
+                        <div class="review-author">
+                            <div class="avatar">ДС</div>
+                            <div>
+                                <b>Дмитрий С.</b>
+                                <span>сентябрь 2026</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="review">
+                        <p>Хожу сюда за суккулентами уже второй год. Всегда что-то новое, и продавцы реально разбираются, а не просто продают.</p>
+                        <div class="review-author">
+                            <div class="avatar">ЮМ</div>
+                            <div>
+                                <b>Юля М.</b>
+                                <span>август 2026</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <a href="#" class="logo">Зелёный <span>угол</span></a>
+                <p>Магазин комнатных растений.<br>Работаем каждый день с 10:00 до 21:00.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Адрес</h4>
+                <address>
+                    ул. Садовая, 14<br>
+                    <a href="tel:+79991234567">+7 (999) 123-45-67</a><br>
+                    <a href="mailto:hello@zelenyi-ugol.ru">hello@zelenyi-ugol.ru</a>
+                </address>
+            </div>
+
+            <div class="footer-col">
+                <h4>Меню</h4>
+                <ul class="footer-links">
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Мы в соцсетях</h4>
+                <div class="socials">
+                    <a href="https://t.me/" target="_blank">Telegram</a>
+                    <a href="https://vk.com/" target="_blank">VK</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Зелёный угол</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
